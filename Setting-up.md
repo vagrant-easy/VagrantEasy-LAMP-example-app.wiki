@@ -38,4 +38,4 @@ To run the box simply navigate to the `VagrantEasy-LAMP` folder and issue the fo
 
 **NOTE I:** If you've never run Vagrant or have never set up an Ubuntu machine using Vagrant, it might take a really long time since it has to download the box from the Atlas cloud. This is a one-time deal only, though.
 
-**NOTE II:** Provisioning the box takes a while since it installs Apache, MySQL, and PHP and sets up the environment. Once you are happy with any changes you make to your Vagrant environment you might want to consider running `$ vagrant package` ([read more about the "vagrant package" command](http://docs.vagrantup.com/v2/cli/package.html)) in order to package your box for later usage/sharing.
+**NOTE II:** Provisioning the box takes a while since it installs Apache, MySQL, and PHP as well as it sets up the environment. Once you are happy with any changes you make to your Vagrant environment you might want to consider running `$ vagrant package` ([read more about the "vagrant package" command](http://docs.vagrantup.com/v2/cli/package.html)) in order to package your box for later usage/sharing.
