@@ -2,6 +2,16 @@
 
 By following the instructions detailed in this document you should be able to set up an Ubuntu guest machine and have it provisioned with Apache, MySQL and PHP; all automagically setup by VagrantEasy's pre-packaged Vagrantfile and scripts.
 
+## Dependencies
+
+* Virtualbox >= 4.3.10 - [Downloads](https://www.virtualbox.org/wiki/Downloads)
+* Vagrant >= 1.5.4 - [Downloads](http://www.vagrantup.com/downloads.html)
+* Vagrant-bindfs >= 0.3.1 - [Docs](https://github.com/gael-ian/vagrant-bindfs) (Windows users may skip this)
+
+### BEFORE YOU CONTINUE!
+
+If you do not know what **Vagrant** is or how it relates to **VirtualBox** we strongly suggest you take a minute to read this: [Why Vagrant?](http://docs.vagrantup.com/v2/why-vagrant/)
+
 ## Folder structure
 
 In order to begin using VagrantEasy's LAMP stack boilerplate you need to clone both the following repositories to your host machine so that they live under the same folder:
