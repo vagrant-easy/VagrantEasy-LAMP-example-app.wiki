@@ -1,0 +1,31 @@
+# Setting up an example LAMP app using VagrantEasy
+
+By following the instructions detailed in this document you should be able to set up an Ubuntu guest machine and have it provisioned with Apache, MySQL and PHP; all automagically setup by VagrantEasy's pre-packaged Vagrantfile and scripts.
+
+## Folder structure
+
+In order to begin using VagrantEasy's LAMP stack boilerplate you need to clone both the following repositories to your host machine so that they live under the same folder:
+
+* [VagrantEasy-LAMP](https://github.com/vagrant-easy/VagrantEasy-LAMP/)
+* [VagrantEasy-LAMP-example-app](https://github.com/vagrant-easy/VagrantEasy-LAMP-example-app/)
+
+If done correctly you should have the following folder structure:
+
+    ┌ Some-folder/
+    ├━ VagrantEasy-LAMP/
+    ├━ VagrantEasy-LAMP-example-app/
+    └━ ...
+
+**NOTE:** If you plan to change the folder name of the example app from `VagrantEasy-LAMP-example-app` to `some-other-name`, you have to make sure to update the appropriate config file under the `VagrantEasy-LAMP` project.
+
+(i.e. `VagrantEasy-LAMP/config/development.yml`)
+
+## Getting the Box up and running
+
+To run the box simply navigate to the `VagrantEasy-LAMP` folder and issue the following command:
+
+    $ vagrant up
+
+**NOTE I:** If you've never run Vagrant or have never set up an Ubuntu machine using Vagrant, it might take a really long time since it has to download the box from the Atlas cloud. This is a one-time deal only, though.
+
+**NOTE II:** Provisioning the box takes a while since it installs Apache, MySQL, and PHP and sets up the environment. Once you are happy with any changes you make to your Vagrant environment you might want to consider running `$ vagrant package` ([read more about the "vagrant package" command](http://docs.vagrantup.com/v2/cli/package.html)) in order to package your box for later usage/sharing.
