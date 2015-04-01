@@ -42,7 +42,7 @@ To run the box simply navigate to the `VagrantEasy-LAMP` folder and issue the fo
 
 ## Accessing your example site
 
-At this point your Vagrant powered Ubuntu LAMP VirtualBox box is up and running. But how can you tell it's running?
+At this point your _Vagrant_ powered _Ubuntu LAMP VirtualBox_ box is up and running. But how can you tell it's truly running?
 
 Currently the machine boots up with a fixed-ip virtualized network and by default it gets the host `example.dev` assigned to it.
 
