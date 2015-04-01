@@ -1,6 +1,6 @@
 # Setting up an example LAMP app using VagrantEasy
 
-By following the instructions detailed in this document you should be able to set up an Ubuntu guest machine and have it provisioned with Apache, MySQL and PHP; all automagically setup by VagrantEasy's pre-packaged Vagrantfile and scripts.
+By following the instructions detailed in this document you should be able to set up a PHP sample site within an Ubuntu guest machine provisioned with Apache, MySQL and PHP; all automagically setup by VagrantEasy's pre-packaged Vagrantfile and scripts.
 
 ## Dependencies
 
