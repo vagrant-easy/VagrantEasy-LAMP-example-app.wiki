@@ -46,7 +46,7 @@ At this point your _Vagrant_ powered _Ubuntu LAMP VirtualBox_ box is up and runn
 
 Currently the machine boots up with a fixed-ip virtualized network and by default it gets the host `example.dev` assigned to it.
 
-We plan to automate this step in future releases, but for now you'll need to add the following to your `/etc/hosts` file (`%WINDIR%\System32\drivers\etc\hosts` in Windows):
+We plan to automate this step in future releases, but for now you'll need to add the following to your `/etc/hosts` file (`%WINDIR%\System32\drivers\etc\hosts` in Windows) in your host machine:
 
     192.168.22.5	example.dev
 
