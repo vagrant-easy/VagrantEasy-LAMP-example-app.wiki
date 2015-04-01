@@ -39,3 +39,17 @@ To run the box simply navigate to the `VagrantEasy-LAMP` folder and issue the fo
 **NOTE I:** If you've never run Vagrant or have never set up an Ubuntu machine using Vagrant, it might take a really long time since it has to download the box from the Atlas cloud. This is a one-time deal only, though.
 
 **NOTE II:** Provisioning the box takes a while since it installs Apache, MySQL, and PHP as well as it sets up the environment. Once you are happy with any changes you make to your Vagrant environment you might want to consider running `$ vagrant package` ([read more about the "vagrant package" command](http://docs.vagrantup.com/v2/cli/package.html)) in order to package your box for later usage/sharing.
+
+## Accessing your example site
+
+At this point your Vagrant powered Ubuntu LAMP VirtualBox box is up and running. But how can you tell it's running?
+
+Currently the machine boots up with a fixed-ip virtualized network and by default it gets the host `example.dev` assigned to it.
+
+We plan to automate this step in future releases, but for now you'll need to add the following to your `/etc/hosts` file (`%WINDIR%\System32\drivers\etc\hosts` in Windows):
+
+    192.168.22.5	example.dev
+
+Hit save and try to access [http://example.dev](http://example.dev) on your favorite browser.
+
+You should now see a full-fledged PHP index file displaying our VagrantEasy logo along with some useful test information.
