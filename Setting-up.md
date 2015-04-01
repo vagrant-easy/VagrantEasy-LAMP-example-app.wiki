@@ -56,4 +56,4 @@ You should now see a full-fledged PHP index file displaying our VagrantEasy logo
 
 ## OK, the site's up! What now?
 
-If you find that you need further information on how to implement this set of tools along with one of your projects, or if you're looking into using these repositories as a base for a more complex solution and you need to understand the inner-workings of the VagrantEasy Vagrantfile, config files, and/or bash-script files, be sure to head on over to our [(Customizing guide)](https://github.com/vagrant-easy/VagrantEasy-LAMP-example-app/wiki/Customizing-guide).
+If you find that you need further information on how to implement this set of tools along with one of your projects, or if you're looking into using these repositories as a base for a more complex solution and you need to understand the inner-workings of the VagrantEasy Vagrantfile, config files, and/or bash-script files, be sure to head on over to our [Customizing guide](https://github.com/vagrant-easy/VagrantEasy-LAMP-example-app/wiki/Customizing-guide).
